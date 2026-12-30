@@ -6,8 +6,9 @@ on:
       folder:
         description: "올릴 폴더 이름 (예: posts/2026-10-01)"
         required: true
-  schedule:
-    - cron: "0 0 * * *"   # 매일 오전 9시(한국 시간). 실제 실행은 늦어질 수 있어요
+  # 2026-12-30 사용자 요청으로 아침 자동 게시를 멈췄어요. 다시 켜려면 아래 두 줄의 # 을 지우세요.
+  # schedule:
+  #   - cron: "0 0 * * *"   # 매일 오전 9시(한국 시간)
 
 permissions:
   contents: write   # 올린 폴더에 posted.txt를 남기기 위해 필요해요
